@@ -6,4 +6,4 @@
 Chrome でしか動きません。
 
 ### 診断結果
-[こちら](Results)
+[こちら](https://github.com/tomosuke/assessment/wiki/Results)
